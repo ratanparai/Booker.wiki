@@ -16,7 +16,8 @@ Get a JSON response about a book.
 
 **URL:** http://localhost/api/book/search
 
-**Sample URL:** http://localhost/api/search/book?title=Harry+Potter&author=rowling 
+**Sample URL:** http://localhost/api/search/book?title=Harry+Potter&author=rowling
+
 **HTTP method:** GET
 
 **parameters:**
