@@ -25,6 +25,43 @@ Get a JSON response about a book.
 * **author:** Name of the author.
 
 
+## Get progress of a book
+Get a JSON response about progress of a book of the authorized user. 
+
+**URL:** http://localhost/api/progress
+
+**Sample URL:** http://localhost/api/progress/70535
+
+**HTTP method:** GET
+
+**parameters:**
+* **book id:** Goodreads book id (required).
+
+
+## Update book progress
+Update a book progress in percentage of the authorized user. 
+
+**URL:** http://localhost/api/progress
+
+**HTTP method:** POST
+
+**parameters:**
+* **book id:** Goodreads book id (required).
+  
+## Mark book as read
+Mark a book as read for a authorized user. 
+
+**URL:** http://localhost/api/read
+
+**HTTP method:** POST
+
+**parameters:**
+* **book id:** Goodreads book id (required).
+
+
+***
+
+## List of HTTP Status Code Replay from Backend App Server and Their Meanings
 | HTTP Status Code | Name                  | Description                                                                                    |
 |------------------|-----------------------|------------------------------------------------------------------------------------------------|
 | 200              | OK                    | The request has succeeded.                                                                     |
